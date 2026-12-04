@@ -127,6 +127,8 @@ La elección de los distintos tipos de gráficos fue una decisión del equipo. B
 
 **Visualización 03:** quisimos contrastar la inversión económica con los resultados deportivos de las escuderías, observando cuándo una mayor inversión se veía reflejada en un mejor rendimiento y cuándo no. La comparación entre equipos grandes y pequeños nos permitía mostrar que el dinero es un factor relevante, pero que no siempre se traduce en éxito deportivo.
 
+**Visualización 04:** Con esta visualización buscábamos generar impacto y llamar la atención del usuario, pero también darle reconocimiento a aquellos pilotos y escuderías que suelen pasar desapercibidos, a pesar de ser capaces de conseguir grandes triunfos. Imaginamos un diseño interactivo que permitiera revelar estas historias de manera sorpresiva, idea que posteriormente le explicamos a una IA. Las imágenes con las coronas fueron editadas en Canva y luego trabajamos el código con ayuda de IA, utilizando Python y la librería Altair para complementar las historias con una representación gráfica de los datos.
+
 *Aclaración: nuestro primer gráfico se llama "visualización 00" porque la hicimso después de nuestros tres gráficos, pero era más introductoria, entonces mantuvimos los otros nombres y colocamos ese por el orden.*
 
 ### Revisión y modificación de las propuestas de IA

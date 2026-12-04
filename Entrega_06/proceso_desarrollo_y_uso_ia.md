@@ -138,3 +138,13 @@ Durante el desarrollo de la página, revisamos constantemente las propuestas ent
 Buscamos darle mayor protagonismo a nuestras propias crónicas, datos, visualizaciones e ideas trabajadas en las entregas anteriores, en lugar de utilizar directamente el contenido que la IA incorporaba al generar la página.
 
 De esta manera, el desarrollo de la webstory fue un proceso de prueba y modificación constante, en el que utilizamos la IA como apoyo para implementar nuestras ideas y volverlas código (que  era lo más complicado), manteniendo como equipo las decisiones narrativas, gráficas y periodísticas del reportaje.
+
+## Ajustes e implementaciones finales – Entrega 06
+
+En esta última entrega nos enfocamos en trabajar los detalles finales de nuestra webstory, corrigiendo errores, incorporando nuevos elementos y mejorando tanto la narrativa periodística como el funcionamiento de la página.
+
+Por un lado, revisamos y modificamos los textos que ya teníamos escritos, desde las crónicas hasta los mensajes que acompañan los elementos interactivos, buscando que la historia tuviera mayor coherencia y que la lectura fuera más fluida.
+
+Además, incorporamos una nueva visualización para complementar nuestra narrativa y darle mayor sustento a la conclusión del reportaje. Nos pareció importante mostrar también aquellas excepciones al dominio de las grandes escuderías, evitando presentar una visión sesgada de la competitividad en la Fórmula 1. Esta visualización fue trabajada con Python y la librería Altair, para luego ser integrada al código de la página.
+
+Finalmente, gran parte del proceso consistió en realizar pruebas, detectar errores y corregirlos. Esto implicó varias conversaciones con la IA y un constante trabajo de prueba y error, especialmente al momento de incorporar los nuevos elementos al código sin alterar lo que ya funcionaba. De esta manera, buscamos que la versión final de nuestra webstory mantuviera la intención original del proyecto, tanto a nivel narrativo como visual e interactivo.
